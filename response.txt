@@ -1,0 +1,24 @@
+Based on the provided subtitle chunks, I'll answer your questions.
+
+1. "where did seedhemaut talked about delhi in their songs?"
+
+Seedhe Maut talks about Delhi in the following songs:
+- "Seedhe Maut - Naksha Shakti dl91.mp3.json" (multiple instances, start: 01:48, end: 02:07)
+- "Seedhe Maut - Naksha Shakti dl91.mp3.json" (specific mention of certain places in Delhi like Jamuna, Dhaliwala, Panipati, Metro, Kichamta, start: 01:48, end: 02:07)
+- "Seedhe Maut - Raat ki Rani Shakti dl91.mp3.json" (start: 02:35, end: 02:43)
+- "Seedhe Maut - TOUR SHIT!.mp3.json" (start: 00:00, end: 00:23)
+
+These instances are scattered throughout their songs, showcasing the artists' deep affection for Delhi.
+
+2. "Find all songs where Seedhe Maut talks about money, success and fame(in which video and at what timestamp)."
+
+Here are some songs where Seedhe Maut talks about money, success and fame:
+
+- "Seedhe Maut - RED.mp3.json" (starts at 02:38, ends at 02:52) - "Put some effort, whether it's Delhi or Mumbai"
+- "Seedhe Maut - Naksha Shakti dl91.mp3.json" (starts at 00:32, ends at 00:48) - "My brother is in Kalyanpuri, another one in Khichdipur, he's a scammer" (This line talks about the brother's scamming nature and thus indirectly talks about money and success)
+- "Seedhe Maut - TOUR SHIT!.mp3.json" (starts at 00:00, ends at 00:23) - "I'm your father, you're my nephew, I'm your brother / On Tuesdays, Fridays, and Sundays, I eat your whole crew" (This line talks about wealth in the form of "your whole crew")
+
+To find these songs and timestamps, go to the following links:
+- "Seedhe Maut - RED.mp3.json" : https://youtu.be/your_video_url#t=02:38:02
+- "Seedhe Maut - Naksha Shakti dl91.mp3.json" : https://youtu.be/your_video_url#t=00:32:00
+- "Seedhe Maut - TOUR SHIT!.mp3.json" : https://youtu.be/your_video_url#t=00:00:00
